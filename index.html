@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanPay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🗑️ CleanPay</h1>
+        <p>Sistem Pendataan Iuran Sampah Warga</p>
+
+        <div class="form">
+            <input type="text" id="nama" placeholder="Nama Warga">
+            <input type="number" id="jumlah" placeholder="Jumlah Iuran (Rp)">
+            <button onclick="tambahData()">Simpan</button>
+        </div>
+
+        <h2>Data Pembayaran</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Iuran</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tabelData"></tbody>
+        </table>
+
+        <div class="total">
+            Total Kas: Rp <span id="totalKas">0</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
